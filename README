@@ -1,0 +1,59 @@
+# SC-512L CNC Lathe Software
+
+Official software installer and updates for the **SineCore SC-512L CNC Lathe**.
+
+This repository is used to distribute software releases, updates, and installation packages for the SC-512L control system.
+
+---
+
+## Download Latest Software
+
+To download the most recent version of the SC-512L software:
+
+👉 https://github.com/SineCoreCNC/SC-512L-Software/releases/latest
+
+Each release contains:
+
+- Full installer package
+- Version number and release notes
+- Software update history
+
+---
+
+## Installation
+
+1. Download the latest installer from the **Releases** page.
+2. Run the installer on the control PC connected to your SC-512L.
+3. Follow the on-screen prompts.
+4. Restart Mach4 when installation is complete.
+
+---
+
+## Release Notes
+
+Release notes and changes for each version are included in the **Releases** section.
+
+Typical updates may include:
+
+- Motion control improvements
+- Homing accuracy improvements
+- UI updates
+- Macro updates
+- Bug fixes
+
+---
+
+## Support
+
+If you experience issues installing or running the software, contact:
+
+support@sinecorecnc.com
+
+---
+
+## SineCore CNC
+
+Designed, assembled, and tested in the USA.
+
+Website:  
+https://sinecorecnc.com
