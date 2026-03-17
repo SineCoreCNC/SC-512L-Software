@@ -25,7 +25,7 @@ Each release contains:
 1. Download the latest installer from the **Releases** page.
 2. Run the installer on the control PC connected to your SC-512L.
 3. Follow the on-screen prompts.
-4. Restart Mach4 when installation is complete.
+4. Start Mach4 when installation is complete.
 
 ---
 
